@@ -1,4 +1,3 @@
-Welcome to the ComputerVision wiki!
 
 Welcome to the ComputerVision wiki!
 
