@@ -1,6 +1,9 @@
 
-Welcome to the ComputerVision wiki!
+Welcome to the Computer Vision wiki!
 
 **Books**
 
 [Richard Szeliski - Computer Vision_ Algorithms and Applications.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10200594/Richard.Szeliski.-.Computer.Vision_.Algorithms.and.Applications.pdf)
+
+[Gonzalez, Rafael C._Digital image processing.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10237891/Gonzalez.Rafael.C._Digital.image.processing.pdf)
+[David A. Forsyth, Jean Ponce - Computer vision_ A modern approach-Prentice Hall (2011).pdf](https://github.com/bharadwajakumar/ComputerVision/files/10237892/David.A.Forsyth.Jean.Ponce.-.Computer.vision_.A.modern.approach-Prentice.Hall.2011.pdf)
