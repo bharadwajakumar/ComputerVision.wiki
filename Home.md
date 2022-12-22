@@ -12,3 +12,9 @@
 ## **Materials**
 
 [Human-vision.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10253258/Human-vision.pdf)
+
+
+
+**## Important Links**
+
+https://web.stanford.edu/class/cs231a/course_notes/
