@@ -9,9 +9,14 @@
 
 [David A. Forsyth, Jean Ponce - Computer vision_ A modern approach-Prentice Hall (2011).pdf](https://github.com/bharadwajakumar/ComputerVision/files/10237892/David.A.Forsyth.Jean.Ponce.-.Computer.vision_.A.modern.approach-Prentice.Hall.2011.pdf)
 
+
+[Katsushi Ikeuchi (editor) - Computer vision _ a reference guide-Springer (2021)_compressed.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10365802/Katsushi.Ikeuchi.editor.-.Computer.vision._.a.reference.guide-Springer.2021._compressed.pdf)
+
 ## **Materials**
 
 [Human-vision.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10253258/Human-vision.pdf)
+
+[Two-View Stereo - Depth.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10365898/Two-View.Stereo.-.Depth.pdf)
 
 
 
