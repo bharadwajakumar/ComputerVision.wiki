@@ -20,6 +20,7 @@
 
 https://medium.com/data-breach/introduction-to-feature-detection-and-matching-65e27179885d
 
+[Image Feature Detectors and Descriptors.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10366727/Image.Feature.Detectors.and.Descriptors.pdf)
 
 **## Important Links**
 
