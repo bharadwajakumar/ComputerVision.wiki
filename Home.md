@@ -22,6 +22,9 @@ https://medium.com/data-breach/introduction-to-feature-detection-and-matching-65
 
 [Image Feature Detectors and Descriptors.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10366727/Image.Feature.Detectors.and.Descriptors.pdf)
 
+[pinhole.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10389943/pinhole.pdf)
+
+
 **## Important Links**
 
 https://web.stanford.edu/class/cs231a/course_notes/
