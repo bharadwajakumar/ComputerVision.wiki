@@ -38,3 +38,5 @@ https://fpcv.cs.columbia.edu/
 ## Example Problem
 
 https://myschool.ng/classroom/physics/46396
+
+https://en.wikipedia.org/wiki/Feature_(computer_vision)
