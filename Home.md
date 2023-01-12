@@ -26,6 +26,8 @@ https://medium.com/data-breach/introduction-to-feature-detection-and-matching-65
 
 [pinhole.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10389943/pinhole.pdf)
 
+https://towardsdatascience.com/image-processing-blob-detection-204dc6428dd
+
 
 **## Important Links**
 
