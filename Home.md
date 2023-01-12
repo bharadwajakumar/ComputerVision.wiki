@@ -32,3 +32,7 @@ https://medium.com/data-breach/introduction-to-feature-detection-and-matching-65
 https://web.stanford.edu/class/cs231a/course_notes/
 
 https://fpcv.cs.columbia.edu/
+
+## Example Problem
+
+https://myschool.ng/classroom/physics/46396
