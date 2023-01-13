@@ -12,6 +12,12 @@
 
 [Katsushi Ikeuchi (editor) - Computer vision _ a reference guide-Springer (2021)_compressed.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10365802/Katsushi.Ikeuchi.editor.-.Computer.vision._.a.reference.guide-Springer.2021._compressed.pdf)
 
+
+## CAT-1 Syllabus Topics
+
+[CAT-1 Syllabus_vision.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10407880/CAT-1.Syllabus_vision.pdf)
+
+
 ## **Materials**
 
 [Human-vision.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10253258/Human-vision.pdf)
