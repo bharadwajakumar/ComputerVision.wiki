@@ -12,6 +12,9 @@
 
 [Katsushi Ikeuchi (editor) - Computer vision _ a reference guide-Springer (2021)_compressed.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10365802/Katsushi.Ikeuchi.editor.-.Computer.vision._.a.reference.guide-Springer.2021._compressed.pdf)
 
+[Ramesh Jain, Rangachar Kasturi, Brian G. Schunck - Machine vision-McGraw-Hill Science_Engineering_Math (1995).pdf](https://github.com/bharadwajakumar/ComputerVision/files/10407882/Ramesh.Jain.Rangachar.Kasturi.Brian.G.Schunck.-.Machine.vision-McGraw-Hill.Science_Engineering_Math.1995.pdf)
+
+
 
 ## CAT-1 Syllabus Topics
 
