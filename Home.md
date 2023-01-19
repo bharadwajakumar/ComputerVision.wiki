@@ -37,6 +37,7 @@ https://medium.com/data-breach/introduction-to-feature-detection-and-matching-65
 
 https://towardsdatascience.com/image-processing-blob-detection-204dc6428dd
 
+https://towardsdatascience.com/depth-estimation-1-basics-and-intuition-86f2c9538cd1
 
 **## Important Links**
 
