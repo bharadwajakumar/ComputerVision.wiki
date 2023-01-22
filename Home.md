@@ -45,6 +45,8 @@ https://web.stanford.edu/class/cs231a/course_notes/
 
 https://fpcv.cs.columbia.edu/
 
+https://www.codingninjas.com/codestudio/library/image-processing-basics
+
 ## Example Problem
 
 https://myschool.ng/classroom/physics/46396
