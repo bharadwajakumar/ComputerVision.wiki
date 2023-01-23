@@ -47,6 +47,8 @@ https://fpcv.cs.columbia.edu/
 
 https://www.codingninjas.com/codestudio/library/image-processing-basics
 
+https://evergreenllc2020.medium.com/fundamentals-of-image-gradients-and-edge-detection-b093662ade1b
+
 ## Example Problem
 
 https://myschool.ng/classroom/physics/46396
