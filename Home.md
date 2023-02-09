@@ -49,6 +49,14 @@ https://www.codingninjas.com/codestudio/library/image-processing-basics
 
 https://evergreenllc2020.medium.com/fundamentals-of-image-gradients-and-edge-detection-b093662ade1b
 
+CAT-2 
+
+https://www.analyticsvidhya.com/blog/2019/10/detailed-guide-powerful-sift-technique-image-matching-python/
+
+https://medium.com/data-breach/introduction-to-surf-speeded-up-robust-features-c7396d6e7c4e
+
+
+
 ## Example Problem
 
 https://myschool.ng/classroom/physics/46396
