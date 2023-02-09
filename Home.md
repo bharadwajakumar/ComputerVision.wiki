@@ -55,6 +55,7 @@ https://www.analyticsvidhya.com/blog/2019/10/detailed-guide-powerful-sift-techni
 
 https://medium.com/data-breach/introduction-to-surf-speeded-up-robust-features-c7396d6e7c4e
 
+https://www.cs.utoronto.ca/~fidler/teaching/2018/CSC420.html
 
 
 ## Example Problem
