@@ -57,6 +57,9 @@ https://medium.com/data-breach/introduction-to-surf-speeded-up-robust-features-c
 
 https://www.cs.utoronto.ca/~fidler/teaching/2018/CSC420.html
 
+https://pokhym.com/2016/10/18/week-3-image-segmentation-and-normalized-cuts/
+
+
 
 ## Example Problem
 
