@@ -59,7 +59,13 @@ https://www.cs.utoronto.ca/~fidler/teaching/2018/CSC420.html
 
 https://pokhym.com/2016/10/18/week-3-image-segmentation-and-normalized-cuts/
 
+https://www.youtube.com/watch?v=OpKccST78GU
 
+https://www.youtube.com/watch?v=h-z9-bMtd7w
+
+https://www.youtube.com/watch?v=oPttO98Y6yg
+
+https://www.youtube.com/watch?v=nfl3HTBdXiM
 
 ## Example Problem
 
