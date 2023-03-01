@@ -67,6 +67,8 @@ https://www.youtube.com/watch?v=oPttO98Y6yg
 
 https://www.youtube.com/watch?v=nfl3HTBdXiM
 
+https://course.ece.cmu.edu/~ee899/project/deepak_mid.htm
+
 ## Example Problem
 
 https://myschool.ng/classroom/physics/46396
