@@ -20,6 +20,8 @@
 
 [CAT-1 Syllabus_vision.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10407880/CAT-1.Syllabus_vision.pdf)
 
+[CAT-2 Syllabus_vision.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10922475/CAT-2.Syllabus_vision.pdf)
+
 
 ## **Materials**
 
