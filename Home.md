@@ -51,6 +51,8 @@ https://evergreenllc2020.medium.com/fundamentals-of-image-gradients-and-edge-det
 
 CAT-2 
 
+https://www.geeksforgeeks.org/image-edge-detection-operators-in-digital-image-processing/
+
 https://www.analyticsvidhya.com/blog/2019/10/detailed-guide-powerful-sift-technique-image-matching-python/
 
 https://medium.com/data-breach/introduction-to-surf-speeded-up-robust-features-c7396d6e7c4e
@@ -68,6 +70,8 @@ https://www.youtube.com/watch?v=oPttO98Y6yg
 https://www.youtube.com/watch?v=nfl3HTBdXiM
 
 https://course.ece.cmu.edu/~ee899/project/deepak_mid.htm
+
+https://nanonets.com/blog/optical-flow/
 
 ## Example Problem
 
