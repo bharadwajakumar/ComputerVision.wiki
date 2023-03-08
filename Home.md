@@ -75,6 +75,10 @@ https://course.ece.cmu.edu/~ee899/project/deepak_mid.htm
 
 https://nanonets.com/blog/optical-flow/
 
+[Optical Flow.pptx](https://github.com/bharadwajakumar/ComputerVision/files/10922701/Optical.Flow.pptx)
+
+[normalized-cuts.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10922774/normalized-cuts.pdf)
+
 ## Example Problem
 
 https://myschool.ng/classroom/physics/46396
