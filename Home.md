@@ -79,6 +79,9 @@ https://nanonets.com/blog/optical-flow/
 
 [normalized-cuts.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10922774/normalized-cuts.pdf)
 
+[block-matching_2.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10927928/block-matching_2.pdf)
+
+
 ## Example Problem
 
 https://myschool.ng/classroom/physics/46396
