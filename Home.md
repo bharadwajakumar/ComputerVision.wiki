@@ -83,6 +83,14 @@ https://nanonets.com/blog/optical-flow/
 
 [block_matching_3.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10927939/block_matching_3.pdf)
 
+[optical_flow_2.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10927943/optical_flow_2.pdf)
+
+[flownet.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10927945/flownet.pdf)
+
+[OpticalFlow_3.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10927951/OpticalFlow_3.pdf)
+
+[glcm.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10927971/glcm.pdf)
+
 
 ## Example Problem
 
