@@ -81,6 +81,8 @@ https://nanonets.com/blog/optical-flow/
 
 [block-matching_2.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10927928/block-matching_2.pdf)
 
+[block_matching_3.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10927939/block_matching_3.pdf)
+
 
 ## Example Problem
 
