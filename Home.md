@@ -97,3 +97,8 @@ https://nanonets.com/blog/optical-flow/
 https://myschool.ng/classroom/physics/46396
 
 https://en.wikipedia.org/wiki/Feature_(computer_vision)
+
+
+## Best Source
+
+https://www.youtube.com/@firstprinciplesofcomputerv3258
