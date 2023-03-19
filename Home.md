@@ -102,3 +102,5 @@ https://en.wikipedia.org/wiki/Feature_(computer_vision)
 ## Best Source
 
 https://www.youtube.com/@firstprinciplesofcomputerv3258
+
+https://towardsdatascience.com/translational-invariance-vs-translational-equivariance-f9fbc8fca63a
