@@ -92,6 +92,11 @@ https://nanonets.com/blog/optical-flow/
 [glcm.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10927971/glcm.pdf)
 
 
+Image stitching: https://www.geeksforgeeks.org/opencv-panorama-stitching/
+
+Image rendering: https://homepages.inf.ed.ac.uk/rbf/CVonline/LOCAL_COPIES/ASHBROOK1/node1.html#SECTION00010000000000000000
+
+
 ## Example Problem
 
 https://myschool.ng/classroom/physics/46396
