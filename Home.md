@@ -22,6 +22,9 @@
 
 [CAT-2 Syllabus_vision.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10922475/CAT-2.Syllabus_vision.pdf)
 
+[FAT_ Syllabus_vision.pdf](https://github.com/bharadwajakumar/ComputerVision/files/11242591/FAT_.Syllabus_vision.pdf)
+
+
 
 ## **Materials**
 
@@ -91,10 +94,21 @@ https://nanonets.com/blog/optical-flow/
 
 [glcm.pdf](https://github.com/bharadwajakumar/ComputerVision/files/10927971/glcm.pdf)
 
+[ShapeFromShading.pdf](https://github.com/bharadwajakumar/ComputerVision/files/11242520/ShapeFromShading.pdf)
+
+[Occupancy_networks.pdf](https://github.com/bharadwajakumar/ComputerVision/files/11242534/Occupancy_networks.pdf)
+
+https://ecampusontario.pressbooks.pub/remotesensing/chapter/chapter-10-photogrammetry-and-structure-from-motion/
+[deep-learning_for_3dshape_generation.pdf](https://github.com/bharadwajakumar/ComputerVision/files/11242572/deep-learning_for_3dshape_generation.pdf)
+
+[neural image rendering.pdf](https://github.com/bharadwajakumar/ComputerVision/files/11242585/neural.image.rendering.pdf)
+
 
 Image stitching: https://www.geeksforgeeks.org/opencv-panorama-stitching/
 
 Image rendering: https://homepages.inf.ed.ac.uk/rbf/CVonline/LOCAL_COPIES/ASHBROOK1/node1.html#SECTION00010000000000000000
+
+https://datagen.tech/guides/synthetic-data/neural-rendering/
 
 
 ## Example Problem
